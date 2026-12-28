@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Terms of Use for My Notes: the rules for chat, names, photos and games." />
+    <title>Terms of Use · My Notes</title>
+    <style>
+      :root {
+        --bg: #f4f6fb;
+        --bg-deep: #e8eef8;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #d5deeb;
+        --surface: rgba(255, 255, 255, 0.82);
+        --accent: #3730a3;
+        --accent-soft: #e0e7ff;
+        --ok: #166534;
+        --ok-bg: #dcfce7;
+        --warn: #92400e;
+        --warn-bg: #fef3c7;
+        --shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+        --radius: 18px;
+        --max: 720px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        color: var(--ink);
+        font-family: "DM Sans", system-ui, sans-serif;
+        line-height: 1.65;
+        background:
+          radial-gradient(1200px 600px at 10% -10%, #c7d2fe 0%, transparent 55%),
+          radial-gradient(900px 500px at 100% 0%, #bae6fd 0%, transparent 45%),
+          linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+
+      .shell {
+        width: min(var(--max), calc(100% - 2rem));
+        margin: 0 auto;
+        padding: 2.5rem 0 4rem;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin-bottom: 1.75rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-mark {
+        width: 2.25rem;
+        height: 2.25rem;
+        border-radius: 0.7rem;
+        display: grid;
+        place-items: center;
+        color: #eef2ff;
+        font-family: Fraunces, Georgia, serif;
+        font-weight: 600;
+        background: linear-gradient(145deg, #4338ca, #0f172a 80%);
+        box-shadow: 0 8px 20px rgba(67, 56, 202, 0.28);
+      }
+
+      header h1 {
+        margin: 0 0 0.65rem;
+        font-family: Fraunces, Georgia, serif;
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+      }
+
+      .lede {
+        margin: 0;
+        max-width: 38rem;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin: 1.5rem 0 0;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.35rem 0.75rem;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--muted);
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+
+      .chip.ok {
+        border-color: transparent;
+        background: var(--ok-bg);
+        color: var(--ok);
+      }
+
+      .chip.warn {
+        border-color: transparent;
+        background: var(--warn-bg);
+        color: var(--warn);
+      }
+
+      .panel {
+        margin-top: 2rem;
+        padding: 1.75rem 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        border-radius: var(--radius);
+        background: var(--surface);
+        backdrop-filter: blur(12px);
+        box-shadow: var(--shadow);
+      }
+
+      @media (min-width: 640px) {
+        .panel {
+          padding: 2.25rem 2.5rem;
+        }
+      }
+
+      nav.toc {
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      nav.toc h2 {
+        margin: 0 0 0.75rem;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      nav.toc ol {
+        margin: 0;
+        padding-left: 1.2rem;
+        columns: 1;
+        gap: 2rem;
+      }
+
+      @media (min-width: 640px) {
+        nav.toc ol {
+          columns: 2;
+        }
+      }
+
+      nav.toc li {
+        margin: 0.25rem 0;
+        break-inside: avoid;
+      }
+
+      nav.toc a {
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      nav.toc a:hover {
+        color: var(--accent);
+      }
+
+      section {
+        margin: 0 0 2rem;
+        scroll-margin-top: 1.5rem;
+      }
+
+      section:last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        margin: 0 0 0.75rem;
+        font-family: Fraunces, Georgia, serif;
+        font-size: 1.35rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      h3 {
+        margin: 1.25rem 0 0.5rem;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+
+      p,
+      ul {
+        margin: 0 0 0.85rem;
+        color: var(--muted);
+      }
+
+      ul {
+        padding-left: 1.2rem;
+      }
+
+      li {
+        margin: 0.35rem 0;
+      }
+
+      li strong,
+      p strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .callout {
+        margin: 1rem 0;
+        padding: 1rem 1.1rem;
+        border-left: 3px solid #4338ca;
+        border-radius: 0 12px 12px 0;
+        background: var(--accent-soft);
+        color: #312e81;
+      }
+
+      .callout p {
+        margin: 0;
+        color: inherit;
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        margin: 1rem 0 1.25rem;
+        border-collapse: collapse;
+        font-size: 0.95rem;
+        overflow: hidden;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+      }
+
+      th,
+      td {
+        padding: 0.75rem 0.85rem;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+
+      th {
+        background: #eef2ff;
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      td {
+        background: #fff;
+        color: var(--muted);
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+
+      footer {
+        margin-top: 2rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      footer p {
+        margin: 0.35rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>My Notes</span>
+      </div>
+
+      <header>
+        <h1>Terms of Use</h1>
+        <p class="lede">The rules for using My Notes (<strong>com.mydailymindnotes</strong>).</p>
+        <div class="meta">
+          <span class="chip">Effective: December 28, 2026</span>
+          <span class="chip"><a href="/">Privacy Policy</a></span>
+        </div>
+      </header>
+
+      <main class="panel">
+        <section>
+          <h2>1. Who can use My Notes</h2>
+          <p>You must be at least 18 years old and sign in with your own Google account. By tapping <strong>I agree</strong> in the app, you accept these terms and our <a href="/">Privacy Policy</a>.</p>
+        </section>
+        <section>
+          <h2>2. What is not allowed</h2>
+          <p>In messages, unique names, profile photos, games and anywhere else other people can see:</p>
+          <ul>
+            <li>Abuse, harassment, bullying, threats or hate against a person or group.</li>
+            <li>Sexual content, and anything that exploits or endangers children.</li>
+            <li>Violent, shocking or illegal content, or help with anything illegal.</li>
+            <li>Pretending to be another person or organisation.</li>
+            <li>Spam, scams, advertising or harmful links.</li>
+            <li>Content you have no right to share, or other people's private information.</li>
+            <li>Cheating, faking scores, or trying to break into or overload the service.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>3. Reporting and blocking</h2>
+          <p>You can report or block another player in chat, in Find Buddy, on the leaderboard and on their request or challenge. We look into reports. We may remove content, hide a name or photo, or suspend or delete an account that breaks these rules, with or without notice. Serious cases may be reported to the authorities.</p>
+        </section>
+        <section>
+          <h2>4. Your content</h2>
+          <p>What you write and upload stays yours. You let us store and show it only as needed to run the app, for example to deliver a message to your buddy. You are responsible for it.</p>
+        </section>
+        <section>
+          <h2>5. Your notes</h2>
+          <p>Notes are stored on your phone and are not backed up by us. Keep your own copy of anything important.</p>
+        </section>
+        <section>
+          <h2>6. The service</h2>
+          <p>My Notes is free and provided as it is. It may change, stop for a while or end, and we cannot promise it is free of errors. As far as the law allows, we are not responsible for lost data or for what other users do.</p>
+        </section>
+        <section>
+          <h2>7. Ending your use</h2>
+          <p>You can delete your account at any time in Settings, or by emailing us.</p>
+        </section>
+        <section>
+          <h2>8. Changes and contact</h2>
+          <p>If these terms change, we change the date above, and the app asks you to agree again when the rules change. Questions or complaints: <a href="mailto:coolboyvinod2001@gmail.com">coolboyvinod2001@gmail.com</a>.</p>
+        </section>
+      </main>
+
+      <footer>
+        <p>© 2026 My Notes (MyDailyMindNotes). All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
