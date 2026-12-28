@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy Policy for My Notes (MyDailyMindNotes): what stays on your phone, what is stored in your account, and how to delete it."
+    />
+    <title>Privacy Policy · My Notes</title>
+    <style>
+      :root {
+        --bg: #f4f6fb;
+        --bg-deep: #e8eef8;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #d5deeb;
+        --surface: rgba(255, 255, 255, 0.82);
+        --accent: #3730a3;
+        --accent-soft: #e0e7ff;
+        --ok: #166534;
+        --ok-bg: #dcfce7;
+        --warn: #92400e;
+        --warn-bg: #fef3c7;
+        --shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+        --radius: 18px;
+        --max: 720px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        color: var(--ink);
+        font-family: "DM Sans", system-ui, sans-serif;
+        line-height: 1.65;
+        background:
+          radial-gradient(1200px 600px at 10% -10%, #c7d2fe 0%, transparent 55%),
+          radial-gradient(900px 500px at 100% 0%, #bae6fd 0%, transparent 45%),
+          linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+
+      .shell {
+        width: min(var(--max), calc(100% - 2rem));
+        margin: 0 auto;
+        padding: 2.5rem 0 4rem;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin-bottom: 1.75rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-mark {
+        width: 2.25rem;
+        height: 2.25rem;
+        border-radius: 0.7rem;
+        display: grid;
+        place-items: center;
+        color: #eef2ff;
+        font-family: Fraunces, Georgia, serif;
+        font-weight: 600;
+        background: linear-gradient(145deg, #4338ca, #0f172a 80%);
+        box-shadow: 0 8px 20px rgba(67, 56, 202, 0.28);
+      }
+
+      header h1 {
+        margin: 0 0 0.65rem;
+        font-family: Fraunces, Georgia, serif;
+        font-size: clamp(2rem, 5vw, 2.75rem);
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+      }
+
+      .lede {
+        margin: 0;
+        max-width: 38rem;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin: 1.5rem 0 0;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.35rem 0.75rem;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--muted);
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+
+      .chip.ok {
+        border-color: transparent;
+        background: var(--ok-bg);
+        color: var(--ok);
+      }
+
+      .chip.warn {
+        border-color: transparent;
+        background: var(--warn-bg);
+        color: var(--warn);
+      }
+
+      .panel {
+        margin-top: 2rem;
+        padding: 1.75rem 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        border-radius: var(--radius);
+        background: var(--surface);
+        backdrop-filter: blur(12px);
+        box-shadow: var(--shadow);
+      }
+
+      @media (min-width: 640px) {
+        .panel {
+          padding: 2.25rem 2.5rem;
+        }
+      }
+
+      nav.toc {
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      nav.toc h2 {
+        margin: 0 0 0.75rem;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      nav.toc ol {
+        margin: 0;
+        padding-left: 1.2rem;
+        columns: 1;
+        gap: 2rem;
+      }
+
+      @media (min-width: 640px) {
+        nav.toc ol {
+          columns: 2;
+        }
+      }
+
+      nav.toc li {
+        margin: 0.25rem 0;
+        break-inside: avoid;
+      }
+
+      nav.toc a {
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      nav.toc a:hover {
+        color: var(--accent);
+      }
+
+      section {
+        margin: 0 0 2rem;
+        scroll-margin-top: 1.5rem;
+      }
+
+      section:last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        margin: 0 0 0.75rem;
+        font-family: Fraunces, Georgia, serif;
+        font-size: 1.35rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      h3 {
+        margin: 1.25rem 0 0.5rem;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+
+      p,
+      ul {
+        margin: 0 0 0.85rem;
+        color: var(--muted);
+      }
+
+      ul {
+        padding-left: 1.2rem;
+      }
+
+      li {
+        margin: 0.35rem 0;
+      }
+
+      li strong,
+      p strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .callout {
+        margin: 1rem 0;
+        padding: 1rem 1.1rem;
+        border-left: 3px solid #4338ca;
+        border-radius: 0 12px 12px 0;
+        background: var(--accent-soft);
+        color: #312e81;
+      }
+
+      .callout p {
+        margin: 0;
+        color: inherit;
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        margin: 1rem 0 1.25rem;
+        border-collapse: collapse;
+        font-size: 0.95rem;
+        overflow: hidden;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+      }
+
+      th,
+      td {
+        padding: 0.75rem 0.85rem;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+
+      th {
+        background: #eef2ff;
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      td {
+        background: #fff;
+        color: var(--muted);
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+
+      footer {
+        margin-top: 2rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      footer p {
+        margin: 0.35rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>My Notes</span>
+      </div>
+
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="lede">
+          My Notes (package name <strong>com.mydailymindnotes</strong>) is a
+          notes app with a calculator, games, buddies and chat. This policy, for
+          the Android app,
+          explains what stays on your phone, what is stored about your account,
+          what other users can see, and how to delete it.
+        </p>
+        <div class="meta">
+          <span class="chip">Effective: December 28, 2026</span>
+          <span class="chip">App version 2.0.0</span>
+          <span class="chip ok">Notes stay on your phone</span>
+          <span class="chip ok">No ads</span>
+        </div>
+      </header>
+
+      <main class="panel">
+        <nav class="toc" aria-label="Contents">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#collect">Information we collect</a></li>
+            <li><a href="#use">How we use information</a></li>
+            <li><a href="#storage">Storage &amp; security</a></li>
+            <li><a href="#third-parties">Third-party services</a></li>
+            <li><a href="#permissions">Permissions</a></li>
+            <li><a href="#delete-account">Delete your account</a></li>
+            <li><a href="#retention">Retention</a></li>
+            <li><a href="#rights">Your choices and rights</a></li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#changes">Changes</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </nav>
+
+        <section id="overview">
+          <h2>1. Overview</h2>
+          <p>
+            You sign in with a Google account to use My Notes. What you write
+            stays on your phone.
+          </p>
+          <div class="callout">
+            <p>
+              <strong>Important:</strong> note titles, note text, folders and
+              saved calculations are stored
+              <strong>only on your device</strong>. They are
+              <strong>not</strong> uploaded to our servers or backed up by us.
+              If you uninstall the app or clear its data, they are gone.
+            </p>
+          </div>
+        </section>
+
+        <section id="collect">
+          <h2>2. Information we collect</h2>
+
+          <h3>2.1 Stored only on your phone</h3>
+          <ul>
+            <li>Notes, folders, archive and trash.</li>
+            <li>Calculator history and saved calculations.</li>
+            <li>Photos and videos you hide in the private gallery, and its PIN.</li>
+            <li>Nicknames you give your buddies.</li>
+            <li>Theme, language, game settings and best scores.</li>
+            <li>
+              A copy of your chats, buddy names, photo links and profile, so
+              you can read them without internet, and messages still waiting to
+              be sent. Signing out removes them. Profile photos the app has
+              shown may stay in its cache.
+            </li>
+          </ul>
+
+          <p>
+            Signing out does not remove your notes or private gallery: the next
+            person who signs in on the same phone can see your notes.
+          </p>
+
+          <h3>2.2 Stored online</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>What</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Account (from Google)</td>
+                  <td>
+                    Name, email address, Google profile photo link, user ID and the
+                    times you signed in. Sign-in also records your IP address
+                  </td>
+                </tr>
+                <tr>
+                  <td>Profile (entered by you)</td>
+                  <td>
+                    First and last name, unique name, and a profile photo if
+                    you upload one
+                  </td>
+                </tr>
+                <tr>
+                  <td>Buddies</td>
+                  <td>
+                    Buddy requests, your buddy list, people you block, and
+                    reports you send about another user
+                  </td>
+                </tr>
+                <tr>
+                  <td>Chat and Bingo</td>
+                  <td>
+                    The messages you send, reactions, when messages were
+                    delivered and read, your Bingo games, and the Bingo matches
+                    you plan with a buddy (the day, time and answer). While the
+                    app is open, your buddies can see that you are online and,
+                    in your chat with them, that you are typing. Everyone who signs
+                    in to the app is also listed on a leaderboard that all
+                    signed-in users can see, with username, photo, game points, games
+                    played and wins. If
+                    you challenge a player, they see your username
+                  </td>
+                </tr>
+                <tr>
+                  <td>Notifications</td>
+                  <td>
+                    A token Google gives this installation so a notification can
+                    be sent to it. On Android 13 and later only if you allow
+                    notifications. A new-message
+                    notification carries the sender's unique name, not the
+                    message
+                  </td>
+                </tr>
+                <tr>
+                  <td>Device and app use, linked to your account</td>
+                  <td>
+                    Brand, model, operating system and version, app version,
+                    language, time zone, a random install ID, and the times the
+                    app was opened
+                  </td>
+                </tr>
+                <tr>
+                  <td>Usage statistics (Google Analytics for Firebase)</td>
+                  <td>
+                    App opens, screens shown and how long the app is used, the
+                    random install ID and an ID Google gives this installation,
+                    phone model, operating system and app version, where the app
+                    was installed from, and an approximate location (country or
+                    city) that Google works out from the IP address
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            We do <strong>not</strong> collect passwords, payment data,
+            contacts, precise location, advertising ID or the content of your
+            notes.
+          </p>
+          <h3>2.3 What other users can see</h3>
+          <p>
+            Other signed-in users can see your <strong>unique name</strong> and
+            <strong>profile photo</strong> (your Google photo until you change
+            it). They cannot see your email address or your real name. A photo
+            you upload is stored at a public web address, so anyone who has the
+            link can open it, without signing in. Your buddies also see the
+            messages you send them, your reactions, when you received and read
+            their messages, your Bingo moves and, after a game, your Bingo card.
+            A buddy you remove or block can still read your earlier chat.
+            You can remove, block or report another user in the app. Chat
+            messages are not end-to-end encrypted.
+          </p>
+        </section>
+
+        <section id="use">
+          <h2>3. How we use information</h2>
+          <ul>
+            <li>To sign you in and show your profile.</li>
+            <li>To run buddies, chat and Bingo, and to look into reports.</li>
+            <li>To send you notifications, if you allow them.</li>
+            <li>
+              To understand how often the app is used and on which devices, so
+              we can fix problems and improve it.
+            </li>
+          </ul>
+          <p>
+            We do not sell your information, share it for advertising, or show
+            ads.
+          </p>
+        </section>
+
+        <section id="storage">
+          <h2>4. Storage &amp; security</h2>
+          <ul>
+            <li>
+              Data sent to our services is encrypted in transit. Database rules
+              let only you read your profile, and only the two people in a chat
+              or game read it. We, who run the service, can access stored data
+              when needed, for example to look into a report.
+            </li>
+            <li>
+              Data on your phone is kept in the app's private storage. Keep your
+              phone locked and up to date.
+            </li>
+          </ul>
+          <p>No method of storage or transmission is 100% secure.</p>
+        </section>
+
+        <section id="third-parties">
+          <h2>5. Third-party services</h2>
+          <p>These companies process data for us, under their own terms:</p>
+          <ul>
+            <li><strong>Google Sign-In:</strong> signing you in.</li>
+            <li>
+              <strong>Supabase:</strong> accounts, database, profile photos and
+              live updates.
+            </li>
+            <li>
+              <strong>Vercel:</strong> runs our server, which deletes accounts
+              and sends new-message notifications.
+            </li>
+            <li>
+              <strong>Google Firebase:</strong> delivering notifications (Cloud
+              Messaging) and usage statistics (Analytics).
+            </li>
+          </ul>
+          <p>Their privacy policies:</p>
+          <ul>
+            <li>
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google</a>
+            </li>
+            <li>
+              <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer" target="_blank">Firebase</a>
+            </li>
+            <li>
+              <a href="https://supabase.com/privacy" rel="noopener noreferrer" target="_blank">Supabase</a>
+            </li>
+            <li>
+              <a href="https://vercel.com/legal/privacy-policy" rel="noopener noreferrer" target="_blank">Vercel</a>
+            </li>
+          </ul>
+        </section>
+
+        <section id="permissions">
+          <h2>6. Permissions</h2>
+          <ul>
+            <li>
+              <strong>Internet:</strong> signing in, your profile, buddies, chat,
+              games, usage statistics and update notices.
+            </li>
+            <li>
+              <strong>Notifications:</strong> only if you allow them.
+            </li>
+            <li>
+              <strong>Photos and videos:</strong> the ones you pick through
+              Android's photo picker, and ones you take for the private gallery
+              with your camera app.
+            </li>
+            <li>
+              The app does not ask for location, contacts, camera or microphone
+              permission.
+            </li>
+          </ul>
+        </section>
+
+        <section id="delete-account">
+          <h2>7. Delete your account</h2>
+          <h3>In the app</h3>
+          <p>
+            Open <strong>Settings</strong>, tap <strong>Delete account</strong> and confirm with Google. You can keep the data on your phone, or erase all app data:
+            notes, private gallery, calculator history, game scores and
+            nicknames.
+          </p>
+          <h3>Without the app</h3>
+          <p>
+            Email
+            <a
+              href="mailto:coolboyvinod2001@gmail.com?subject=Delete%20my%20My%20Notes%20account"
+              >coolboyvinod2001@gmail.com</a
+            >
+            from the address of the Google account you used, with the subject
+            "Delete my My Notes account". We delete it within 30 days.
+          </p>
+          <h3>What is deleted</h3>
+          <p>
+            Your sign-in account, profile, unique name, profile photo, device
+            records, notification token and app-open history, your buddy links,
+            requests and block list, your leaderboard entry, game results and challenges, your Bingo games and
+            planned matches, and
+            your chats with all their messages (for the other person too).
+            Another person's phone can keep a saved copy until the app there
+            updates that chat or they sign out.
+          </p>
+          <h3>What is kept</h3>
+          <p>
+            Reports you sent or that were sent about you are kept so that abuse
+            can be looked into.
+          </p>
+          <p>
+            Our providers keep technical server logs, which can include your IP
+            address, for a limited time.
+          </p>
+          <p>
+            Firebase Analytics statistics are not stored under your account and
+            are removed automatically after Google's retention period, which is
+            at most 14 months. After
+            deletion we cannot link them to you.
+          </p>
+        </section>
+
+        <section id="retention">
+          <h2>8. Retention</h2>
+          <ul>
+            <li>
+              Account, profile, device records, buddies, chats and game data are
+              kept until you delete your account.
+            </li>
+            <li>
+              Reports are kept for as long as needed to look into abuse, also
+              after an account is deleted.
+            </li>
+            <li>
+              Notes stay on your phone until you delete them, clear the app's
+              data or uninstall it. Notes in Trash are removed after 30 days.
+            </li>
+          </ul>
+        </section>
+
+        <section id="rights">
+          <h2>9. Your choices and rights</h2>
+          <ul>
+            <li>
+              You can change your profile in the app and delete your account at
+              any time.
+            </li>
+            <li>
+              You can email us to ask for a copy of your data, a correction or
+              deletion, or to object to its use.
+            </li>
+            <li>
+              We use account data to provide the service you sign up for, and
+              device and usage data to keep the app working and improve it.
+            </li>
+            <li>
+              Google, Supabase and Vercel may process data on servers outside your
+              country. You can
+              also complain to your local data protection authority.
+            </li>
+          </ul>
+        </section>
+
+        <section id="children">
+          <h2>10. Children</h2>
+          <p>
+            My Notes is not directed at children under 13 (or the minimum age
+            required in your country). We do not knowingly collect personal
+            information from children. If you believe a child has given us such
+            information, contact us and we will delete it.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>11. Changes to this policy</h2>
+          <p>
+            We may update this policy as the app changes. The "Effective" date
+            at the top changes when we do.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>12. Contact</h2>
+          <p>Questions about this policy or your data in My Notes:</p>
+          <ul>
+            <li>
+              Email:
+              <a href="mailto:coolboyvinod2001@gmail.com"
+                >coolboyvinod2001@gmail.com</a
+              >
+            </li>
+            <li>
+              App: My Notes · Android package
+              <code>com.mydailymindnotes</code>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p>© 2026 My Notes (MyDailyMindNotes). All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
